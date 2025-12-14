@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "features": "Funktionen",
+    "howItWorks": "So funktioniert's",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Verwalten Sie Ihre Immobilien mit KI-gestützter Intelligenz",
+    "subtitle": "Die ultimative Immobilienverwaltungsplattform für moderne Vermieter",
+    "cta": "Jetzt starten"
+  },
+  "keyFeatures": {
+    "title": "Hauptmerkmale",
+    "property": {
+      "title": "Immobilienverwaltung",
+      "description": "Verwalten Sie alle Ihre Immobilien in einem zentralen Dashboard"
+    },
+    "ai": {
+      "title": "KI-Automatisierung",
+      "description": "Intelligente Automatisierung für Mieteinzug und Wartungsplanung"
+    },
+    "dashboard": {
+      "title": "Smart Dashboard",
+      "description": "Echtzeit-Einblicke und Analysen auf Knopfdruck"
+    }
+  },
+  "dashboard": {
+    "title": "Live Dashboard Vorschau",
+    "totalProperties": "Immobilien Gesamt",
+    "tenants": "Aktive Mieter",
+    "rentDue": "Fällige Miete",
+    "openTickets": "Offene Tickets"
+  },
+  "statistics": {
+    "rentCollected": "Gesammelte Miete",
+    "responseTime": "Durchschn. Reaktionszeit",
+    "happyLandlords": "Zufriedene Vermieter"
+  },
+  "features": {
+    "title": "Alles was Sie brauchen",
+    "property": {
+      "title": "Immobilienverwaltung",
+      "benefit": "Verfolgen Sie alle Immobiliendetails, Dokumente und Historie an einem Ort"
+    },
+    "tenant": {
+      "title": "Mieterportal",
+      "benefit": "Geben Sie Mietern 24/7 Zugang zur Mietzahlung und Anfragen"
+    },
+    "rent": {
+      "title": "Miet-Tracker",
+      "benefit": "Automatisierter Mieteinzug mit Zahlungserinnerungen"
+    },
+    "maintenance": {
+      "title": "Wartungs-Hub",
+      "benefit": "Verfolgen und lösen Sie Wartungsanfragen effizient"
+    },
+    "documents": {
+      "title": "Dokumentenspeicher",
+      "benefit": "Sichere Cloud-Speicherung für alle Ihre Immobiliendokumente"
+    },
+    "analytics": {
+      "title": "Smart Analytics",
+      "benefit": "Datengesteuerte Einblicke zur Maximierung Ihrer Mieteinnahmen"
+    }
+  },
+  "howItWorks": {
+    "title": "So funktioniert's",
+    "step1": {
+      "title": "Registrieren",
+      "description": "Erstellen Sie Ihr Konto in unter 2 Minuten"
+    },
+    "step2": {
+      "title": "Immobilien hinzufügen",
+      "description": "Importieren Sie Ihre Immobilien und Mieterinformationen"
+    },
+    "step3": {
+      "title": "Alles verwalten",
+      "description": "Steuern Sie Ihr gesamtes Portfolio von einem Dashboard aus"
+    }
+  },
+  "about": {
+    "title": "Über X'Immo",
+    "problem": "Das Problem",
+    "problemText": "Immobilienverwaltung ist komplex, zeitaufwändig und erfordert oft mehrere Tools und Tabellen.",
+    "solution": "Unsere Lösung",
+    "solutionText": "X'Immo bringt alles in einer KI-gestützten Plattform zusammen, automatisiert mühsame Aufgaben und gibt Ihnen vollständige Transparenz.",
+    "vision": "Unsere Vision",
+    "visionText": "Wir bauen die Zukunft der Immobilienverwaltung – wo Technologie die Komplexität übernimmt und Sie sich auf das Wachstum Ihres Portfolios konzentrieren.",
+    "stat1": "Verwaltete Immobilien",
+    "stat2": "Gesparte Stunden/Monat",
+    "stat3": "Kundenzufriedenheit"
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Bereit, Ihre Immobilienverwaltung zu transformieren?",
+    "name": "Vollständiger Name",
+    "email": "E-Mail-Adresse",
+    "phone": "Telefonnummer",
+    "properties": "Anzahl der Immobilien",
+    "message": "Nachricht",
+    "submit": "Nachricht senden",
+    "success": "Vielen Dank! Wir melden uns in Kürze."
+  },
+  "chatbot": {
+    "greeting": "Hallo, ich bin X-Bot. Brauchen Sie Hilfe bei der Immobilienverwaltung?",
+    "placeholder": "Geben Sie Ihre Nachricht ein...",
+    "response": "Danke für Ihre Nachricht! Unser Team wird sich in Kürze bei Ihnen melden."
+  },
+  "footer": {
+    "copyright": "© 2024 X'Immo. Alle Rechte vorbehalten."
+  }
+}

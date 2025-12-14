@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Manage Your Properties with AI-Powered Intelligence",
+    "subtitle": "The Ultimate Property Management Platform for Modern Landlords",
+    "cta": "Get Started"
+  },
+  "keyFeatures": {
+    "title": "Key Features",
+    "property": {
+      "title": "Property Listing",
+      "description": "Manage all your properties in one centralized dashboard"
+    },
+    "ai": {
+      "title": "AI Automation",
+      "description": "Smart automation for rent collection and maintenance scheduling"
+    },
+    "dashboard": {
+      "title": "Smart Dashboard",
+      "description": "Real-time insights and analytics at your fingertips"
+    }
+  },
+  "dashboard": {
+    "title": "Live Dashboard Preview",
+    "totalProperties": "Total Properties",
+    "tenants": "Active Tenants",
+    "rentDue": "Rent Due This Month",
+    "openTickets": "Open Tickets"
+  },
+  "statistics": {
+    "rentCollected": "Total Rent Collected",
+    "responseTime": "Avg. Response Time",
+    "happyLandlords": "Happy Landlords"
+  },
+  "features": {
+    "title": "Everything You Need",
+    "property": {
+      "title": "Property Management",
+      "benefit": "Track all property details, documents, and history in one place"
+    },
+    "tenant": {
+      "title": "Tenant Portal",
+      "benefit": "Give tenants 24/7 access to pay rent and submit requests"
+    },
+    "rent": {
+      "title": "Rent Tracker",
+      "benefit": "Automated rent collection with payment reminders"
+    },
+    "maintenance": {
+      "title": "Maintenance Hub",
+      "benefit": "Track and resolve maintenance requests efficiently"
+    },
+    "documents": {
+      "title": "Document Storage",
+      "benefit": "Secure cloud storage for all your property documents"
+    },
+    "analytics": {
+      "title": "Smart Analytics",
+      "benefit": "Data-driven insights to maximize your rental income"
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "step1": {
+      "title": "Sign Up",
+      "description": "Create your account in under 2 minutes"
+    },
+    "step2": {
+      "title": "Add Properties",
+      "description": "Import your properties and tenant information"
+    },
+    "step3": {
+      "title": "Manage Everything",
+      "description": "Control your entire portfolio from one dashboard"
+    }
+  },
+  "about": {
+    "title": "About X'Immo",
+    "problem": "The Problem",
+    "problemText": "Property management is complex, time-consuming, and often requires juggling multiple tools and spreadsheets.",
+    "solution": "Our Solution",
+    "solutionText": "X'Immo brings everything together in one AI-powered platform, automating tedious tasks and giving you complete visibility.",
+    "vision": "Our Vision",
+    "visionText": "We're building the future of property management—where technology handles the complexity, and you focus on growing your portfolio.",
+    "stat1": "Properties Managed",
+    "stat2": "Hours Saved Monthly",
+    "stat3": "Customer Satisfaction"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to transform your property management?",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "properties": "Number of Properties",
+    "message": "Message",
+    "submit": "Send Message",
+    "success": "Thank you! We'll be in touch soon."
+  },
+  "chatbot": {
+    "greeting": "Hi, I'm X-Bot. Need help managing properties?",
+    "placeholder": "Type your message...",
+    "response": "Thanks for your message! Our team will get back to you shortly."
+  },
+  "footer": {
+    "copyright": "© 2024 X'Immo. All rights reserved."
+  }
+}
